@@ -35,7 +35,7 @@ The type, impact, feasibility, and priority labels are hypotheses, not findings 
 
 ## Validation plan
 
-Before roadmap commitment:
+The detailed prospective protocol, consent/privacy safeguards, non-leading prompts, evidence fields, opportunity-specific checks, and empty results log are in [`research-validation-plan.md`](./research-validation-plan.md). No participants have been interviewed and no product feedback has been collected. Before roadmap commitment:
 
 - Interview 5–8 developers who recently joined or changed an unfamiliar repository; ask for recent examples rather than opinions about a proposed feature.
 - Observe users completing an architecture and change-impact task in Code0, recording task completion, verification time, confidence, and friction.

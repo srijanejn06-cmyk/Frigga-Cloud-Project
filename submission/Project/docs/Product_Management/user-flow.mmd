@@ -1,0 +1,14 @@
+flowchart TD
+    A[Developer opens repository] --> B[Ask Code0 a code question]
+    B --> C[Retrieve relevant source context]
+    C --> D{Evidence found?}
+    D -- Yes --> E[Generate answer with citations]
+    D -- Partial --> F[Label supported facts and inference]
+    D -- No --> G[Explain evidence not found]
+    E --> H[Developer opens cited source]
+    F --> H
+    G --> I[Developer refines question]
+    H --> J{Citation current and accessible?}
+    J -- Yes --> K[Verify answer]
+    J -- No --> L[Show stale or unavailable warning]
+    L --> C

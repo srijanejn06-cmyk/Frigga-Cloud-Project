@@ -2,7 +2,7 @@
 
 ## Assessment scope
 
-The Software Testing assessment targets the authentic CodeZero extension, not the CampusTask application's quality. The selected public testing workspace is [srijanejn06-cmyk/Frigga-Cloud-Project](https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project). Four genuine interactions were performed against the open local workspace; the Files view showed no team-graph repositories connected. TC-006, TC-010, TC-012, and TC-014 are Pass; TC-017 is Fail; the remaining 25 cases are Not Run.
+The Software Testing assessment targets the authentic CodeZero extension, not the CampusTask application's quality. The selected public testing workspace is [srijanejn06-cmyk/Frigga-Cloud-Project](https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project). Four genuine interactions were performed against the open local workspace; the Files view showed no team-graph repositories connected. TC-006, TC-010, TC-012, and TC-014 are Pass; TC-017 is Fail; the remaining 25 cases are Blocked because the current session does not expose the VS Code CodeZero Chat.
 
 The two records in [`confirmed-bugs.md`](./confirmed-bugs.md) are fixed CampusTask application defects discovered during software-development verification. They are **not CodeZero findings** and must not be counted as CodeZero bugs.
 
@@ -23,4 +23,4 @@ No CodeZero defect is currently available to retest. If a CodeZero defect is rep
 3. Retest the exact steps after a fix and execute related regression cases.
 4. Preserve both the original and retest attempts; never overwrite actual results.
 
-CodeZero was exercised for code tracing, QA discovery, repeatability, and product review. The one reproduced defect is recorded above. The other 25 cases remain Not Run and must not be reported as passed.
+CodeZero was exercised for code tracing, QA discovery, repeatability, and product review. The one reproduced defect is recorded above. The other 25 cases are Blocked and must not be reported as passed or as executed.

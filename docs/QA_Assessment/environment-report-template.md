@@ -9,9 +9,9 @@
 | Browser and version | Microsoft Edge 159.0.4402.55; integrated browser used for app workflows |
 | Repository name and URL | CampusTask Frigga Assessment; subsequently published to https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project |
 | Repository commit hash | Application checks ran against source commit `2a57422bb5fe70b6431bb7f09f3198456d55bfe4`; this follow-up changes assessment documentation only, not application code. |
-| Test date and timezone | 2026-12-14, IST (UTC+05:30); exact per-operation times were not captured |
-| Frigga account / CodeZero authentication | A genuine CodeZero Chat response was received on 2026-12-14. No credentials, one-time codes, or API keys were recorded. |
-| Observed CodeZero behavior | Four genuine read-only interactions were completed. The UI showed `OpenRouter · free`; the Files view showed no team-graph repositories, and chat fell back to the open local workspace. One response-quality failure is documented as CODEZERO-001. |
+| Test date and timezone | 2026-12-14, IST (UTC+05:30); the latest access check was at 22:53 IST. Historical per-operation times were not captured. |
+| Frigga account / CodeZero authentication | Four genuine CodeZero Chat responses were received earlier on 2026-12-14. The currently shared Frigga setup portal showed a signed-in account and active plan; the VS Code extension chat was not exposed to this session. No credentials, one-time codes, or API keys were recorded. |
+| Observed CodeZero behavior | Four genuine read-only interactions were completed. The UI showed `OpenRouter · free`; the Files view showed no team-graph repositories, and chat fell back to the open local workspace. One response-quality failure is documented as CODEZERO-001. The other 25 cases are now Blocked pending interactive extension-chat access and, for remote tests, repository connection. |
 | Database mode | Local MongoDB Windows service, MongoDB 8.2.1, reachable at 127.0.0.1:27017 |
 | Network | Local API/UI checks used loopback; no external database credentials required |
 
@@ -36,4 +36,4 @@
 
 ## CodeZero access boundary
 
-Four genuine CodeZero interactions and three screenshots are recorded in the usage reflection. TC-006, TC-010, TC-012 and TC-014 are Pass; TC-017 is Fail; 25 cases are Not Run. The team repository graph was empty during the interactions. No credentials or API keys are included in this report.
+Four genuine CodeZero interactions and three screenshots are recorded in the usage reflection. TC-006, TC-010, TC-012 and TC-014 are Pass; TC-017 is Fail; 25 cases are Blocked because this session cannot operate the extension chat. The team repository graph was empty during the interactions. No credentials or API keys are included in this report.

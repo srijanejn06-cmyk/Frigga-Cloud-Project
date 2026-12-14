@@ -36,4 +36,8 @@ On 2026-12-14 (IST), the authentic `frigga.code0` CodeZero AI IDE v2.3.2 was use
 
 ## Overall
 
-Four genuine CodeZero interactions are recorded (workflow trace, QA discovery, repeated prompt, product review). The resulting outputs and source checks informed the Software Development, Software Testing, and Product Management records. They do not represent CodeZero-assisted code changes, completion of all 30 CodeZero tests, or user research. The complete remaining case statuses are in `test-cases.csv` and actual attempts in `execution-log.csv`.
+Four genuine CodeZero interactions are recorded (workflow trace, QA discovery, repeated prompt, product review). The resulting outputs and source checks informed the Software Development, Software Testing, and Product Management records. They do not represent CodeZero-assisted code changes, completion of all 30 CodeZero tests, or user research.
+
+## Current access check — 2026-12-14, 22:53 IST
+
+The shared Frigga browser page displayed the signed-in setup portal and stated that the CodeZero plan is active. It did not expose the VS Code extension chat or a way to send a CodeZero prompt. No new CodeZero prompt or test was attempted through the portal or a substitute tool. The 25 unexecuted cases are marked **Blocked** with this access limitation in `test-cases.csv` and `execution-log.csv`. Remote/indexed-repository cases also require the team repository connection, which was absent in the earlier Files view.

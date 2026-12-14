@@ -131,7 +131,7 @@ The Node test suite exercises the same task validator used by the API and starts
 - Backend and frontend dependency audits: 0 vulnerabilities each.
 - Local MongoDB-backed API CRUD, validation, search/filter, and error cases passed.
 - Browser create/edit/status/search/filter/delete, responsive layout, modal keyboard use, and API error/retry checks passed.
-- All 33 CampusTask QA cases passed. CodeZero testing recorded 4 Pass, 1 Fail (CODEZERO-001), and 25 Not Run. The CodeZero test cases, execution log, defect report and screenshots are in `docs/QA_Assessment/`. The two original UI captures are application evidence; three additional screenshots are genuine CodeZero evidence.
+- All 33 CampusTask QA cases passed. CodeZero testing recorded 4 Pass, 1 Fail (CODEZERO-001), and 25 Blocked because the current session exposes the signed-in Frigga portal but not the VS Code CodeZero Chat. The CodeZero test cases, execution log, defect report and screenshots are in `docs/QA_Assessment/`. The two original UI captures are application evidence; three additional screenshots are genuine CodeZero evidence.
 
 ## Screenshots and demo
 
@@ -149,20 +149,21 @@ Genuine CodeZero captures are [`CodeZero-activity-01-add-new-task-trace.png`](./
 
 - Automated backend tests cover validator and Express HTTP behavior; they do not connect to MongoDB. Database-backed API and browser CRUD were verified manually and recorded in the QA execution log.
 - The app has no authentication or per-user data isolation. Use it as the assessment/demo task board and do not enter sensitive information.
-- CodeZero Chat returned several read-only responses. Four cases passed, one failed due to inaccurate UI test guidance (CODEZERO-001), and 25 remain Not Run. The Files view showed no repositories connected to the team graph; activity used the local workspace. The product improvement candidates still need validation with users.
+- CodeZero Chat returned four genuine read-only responses. Four cases passed, one failed due to inaccurate UI test guidance (CODEZERO-001), and 25 are Blocked pending interactive extension-chat access. The Files view showed no repositories connected to the team graph; prior activity used the local workspace. The product improvement candidates still need validation with users.
 
 ## Assessment deliverables
 - QA execution instructions, Code0 cases, CampusTask cases, and templates: `docs/QA_Assessment/`
 - Product opportunities, three proposals, roadmap and detailed evidence-linked answers PRD: `docs/Product_Management/`
+- Prospective, not-yet-executed user research validation protocol: [`docs/Product_Management/research-validation-plan.md`](./docs/Product_Management/research-validation-plan.md)
 - Demo walkthrough: [`docs/demo-guide.md`](./docs/demo-guide.md)
 - Requirement-by-requirement status and remaining blockers: [`docs/assessment-completion-checklist.md`](./docs/assessment-completion-checklist.md)
 - Confirmed fixed defect reports: [`docs/QA_Assessment/confirmed-bugs.md`](./docs/QA_Assessment/confirmed-bugs.md)
 
-CampusTask execution results are developer verification, not a substitute for the Software Testing assessment. The testing assessment targets CodeZero itself. Its current results are TC-006, TC-010, TC-012 and TC-014 Pass; TC-017 Fail; 25 Not Run. See `docs/QA_Assessment/test-cases.csv` and `execution-log.csv`.
+CampusTask execution results are developer verification, not a substitute for the Software Testing assessment. The testing assessment targets CodeZero itself. Its current results are TC-006, TC-010, TC-012 and TC-014 Pass; TC-017 Fail; 25 Blocked. See `docs/QA_Assessment/test-cases.csv` and `execution-log.csv`.
 
 ## CodeZero development-tool reflection
 
 The authentic [CodeZero VS Code extension](https://marketplace.visualstudio.com/items?itemName=frigga.code0) (`frigga.code0`) was used for code understanding, QA discovery, repeatability, and product review. Prompts, response summaries, independent checks, and evidence are recorded in [`docs/QA_Assessment/code0-usage-reflection-template.md`](./docs/QA_Assessment/code0-usage-reflection-template.md). CodeZero did not generate, change, or debug application code, so no implementation activity is claimed.
 
 ## Assessment notes
-This project folder has a credential-free local MongoDB configuration in ignored `server/.env`; it is not part of the submission. The public repository is [srijanejn06-cmyk/Frigga-Cloud-Project](https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project). Include the latest CodeZero activity record and evidence in the final repository submission; keep the application screenshots and CodeZero screenshot clearly distinguished.
+This project folder has a credential-free local MongoDB configuration in ignored `server/.env`; it is not part of the submission. The public repository is [srijanejn06-cmyk/Frigga-Cloud-Project](https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project). The original three assessment emails were not available in the workspace or current session attachments; the checklist therefore maps the requirement summaries supplied in the conversation and marks exact email comparison as blocked. Keep the application screenshots and CodeZero screenshots clearly distinguished.

@@ -7,7 +7,7 @@ This pack covers two separate targets:
 - CodeZero extension exploration in `test-cases.csv`.
 - CampusTask application verification in `application-test-cases.csv`.
 
-The cases began as test designs; current outcomes are recorded in the CSVs. The CampusTask cases have been executed and are marked Pass. Current CodeZero results: TC-006, TC-010, TC-012 and TC-014 Pass; TC-017 Fail (CODEZERO-001); 25 Not Run. Append each later attempt to `execution-log.csv` rather than overwriting prior records. Do not change a status, record an actual result, or attach evidence without execution.
+The cases began as test designs; current outcomes are recorded in the CSVs. The CampusTask cases have been executed and are marked Pass. Current CodeZero results: TC-006, TC-010, TC-012 and TC-014 Pass; TC-017 Fail (CODEZERO-001); 25 Blocked. The current shared browser exposes the signed-in Frigga setup page, not the VS Code CodeZero Chat; the blocked cases have not been executed. Append each later attempt to `execution-log.csv` rather than overwriting prior records. Do not change a status, record an actual result, or attach evidence without execution.
 
 ## 1. Record the environment
 
