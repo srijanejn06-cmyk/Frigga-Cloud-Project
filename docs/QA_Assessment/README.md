@@ -23,5 +23,6 @@ This folder contains a test plan for both the Code0 VS Code extension exploratio
 - Genuine screenshots: [`TC-APP-17-task-board-empty.png`](./evidence/TC-APP-17-task-board-empty.png) and [`TC-APP-18-task-created.png`](./evidence/TC-APP-18-task-created.png).
 - Code0: 30/30 cases are Blocked. The only Code0-branded Marketplace match inspected (`Code0.code0-custom` 0.1.0) describes itself as a custom theme and has no commands; it was uninstalled. No assistant product, login, or Code0 session was available, so no Code0 behavior is claimed.
 - Execution timestamps were not captured for each individual operation; the CSV records the verified local session date and timezone (IST), not fabricated per-case times.
+- The source and evidence were pushed to the public [Frigga-Cloud-Project repository](https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project).
 
 No confirmed application defects remain from the executed checks. The browser check initially exposed the missing React Vite plugin and dialog focus handling; both were fixed and re-tested before these final records were written.

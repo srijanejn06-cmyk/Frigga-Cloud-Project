@@ -7,8 +7,8 @@
 | Code0 extension version | No verified Code0 assistant extension available. Marketplace result `Code0.code0-custom` 0.1.0 describes itself as a custom theme; it was inspected and uninstalled. |
 | Node.js / npm versions | Node.js v24.11.0 / npm 11.6.1 (server requires Node.js 20.19+) |
 | Browser and version | Microsoft Edge 159.0.4402.55; integrated browser used for app workflows |
-| Repository name and URL | CampusTask Frigga Assessment; local folder only, no GitHub remote |
-| Repository commit hash | Not available at test time; project initially had no `.git` directory |
+| Repository name and URL | CampusTask Frigga Assessment; subsequently published to https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project |
+| Repository commit hash | Tests ran before Git initialization against the same working tree, subsequently committed as `90f18b9b6e5bcb5b2e92e3d5f4e4fb08328b5c3e` |
 | Test date and timezone | 2026-12-14, IST (UTC+05:30); exact per-operation times were not captured |
 | Authentication | No Code0 authentication performed; no credentials recorded |
 | Database mode | Local MongoDB Windows service, MongoDB 8.2.1, reachable at 127.0.0.1:27017 |

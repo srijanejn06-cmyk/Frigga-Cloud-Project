@@ -108,4 +108,4 @@ CampusTask execution results are recorded in the QA CSVs. Code0 cases remain blo
 Complete the activity log in `docs/code0-development-log.md` only after performing the corresponding actions in Code0. Record the prompt, output summary and independent verification. Do not claim an activity that was not performed.
 
 ## Assessment notes
-This project folder now has a credential-free local MongoDB configuration in ignored `server/.env`; it is not part of the submission. The folder was not originally a Git repository and has no GitHub remote. No Code0 assistant results or GitHub publication are claimed. Complete the Code0 and GitHub actions noted in the QA records before final submission.
+This project folder has a credential-free local MongoDB configuration in ignored `server/.env`; it is not part of the submission. The assessment was committed and pushed to the public repository [srijanejn06-cmyk/Frigga-Cloud-Project](https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project). Code0 assistant testing remains blocked: the only matching Marketplace item was an unrelated custom theme, so no Code0 behavior or login is claimed.
