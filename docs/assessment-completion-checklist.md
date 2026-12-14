@@ -62,7 +62,7 @@ This checklist maps the three internship requirement briefs supplied in the conv
 | Ensure no credentials/secrets are committed | COMPLETE | No real `.env` is tracked; local `server/.env` is ignored. Example environment files contain placeholders. |
 | Run application and available tests | COMPLETE | Current MongoDB service, API, and client responded; database list was empty after cleanup. Automated tests, build, and dependency audits passed. |
 | Preserve existing application screenshots and label their scope | COMPLETE | `TC-APP-17-task-board-empty.png` and `TC-APP-18-task-created.png` remain in the QA evidence folder and are labelled application-only throughout the docs. |
-| Latest assessment updates committed and pushed | COMPLETE | Public `main` is at `722f8b5bfc46bafec03b290590244c69857ffd2f`; worktree was clean after push. |
+| Latest assessment updates committed and pushed | COMPLETE | Public `main` is at `fd5cb30bfa15fe0828f026afccdd21ae0f28da7c`; worktree was clean after push. |
 
 ## Final status and remaining student actions
 
