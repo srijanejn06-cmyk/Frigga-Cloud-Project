@@ -96,11 +96,14 @@ The Node test suite exercises the same task validator used by the API and starts
 - Backend and frontend dependency audits: 0 vulnerabilities each.
 - Local MongoDB-backed API CRUD, validation, search/filter, and error cases passed.
 - Browser create/edit/status/search/filter/delete, responsive layout, modal keyboard use, and API error/retry checks passed.
-- The test cases and captured outcomes are in `docs/QA_Assessment/`; genuine UI captures are in `docs/QA_Assessment/evidence/`.
+- All 33 CampusTask QA cases passed; 30 Code0 assessment cases remain blocked because the authentic assistant was unavailable. The test cases and captured outcomes are in `docs/QA_Assessment/`; genuine UI captures are in `docs/QA_Assessment/evidence/`.
 
 ## Assessment deliverables
 - QA execution instructions, Code0 cases, CampusTask cases, and templates: `docs/QA_Assessment/`
 - Product opportunities, three proposals, roadmap and detailed evidence-linked answers PRD: `docs/Product_Management/`
+- Demo walkthrough: [`docs/demo-guide.md`](./docs/demo-guide.md)
+- Requirement-by-requirement status and remaining blockers: [`docs/assessment-completion-checklist.md`](./docs/assessment-completion-checklist.md)
+- Confirmed fixed defect reports: [`docs/QA_Assessment/confirmed-bugs.md`](./docs/QA_Assessment/confirmed-bugs.md)
 
 CampusTask execution results are recorded in the QA CSVs. Code0 cases remain blocked because the only matching Marketplace item was a custom theme rather than the Code0 assistant; no Code0 behavior or login is claimed. Do not record unobserved outcomes as Pass/Fail.
 
