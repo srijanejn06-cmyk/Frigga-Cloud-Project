@@ -10,10 +10,11 @@ This folder contains a test plan for the CodeZero VS Code extension and the Camp
 - [`execution-log.csv`](./execution-log.csv) — append one row for each actual attempt.
 - [`environment-report-template.md`](./environment-report-template.md) — environment capture.
 - [`bug-report-template.md`](./bug-report-template.md) — reproducible issue reporting.
+- [`CODEZERO-001-invalid-ui-test-guidance.md`](./CODEZERO-001-invalid-ui-test-guidance.md) — independently verified CodeZero response-quality defect.
 - [`codezero-findings-triage.md`](./codezero-findings-triage.md) — separates CodeZero defects, usability improvements, and feature requests; application defects are explicitly out of CodeZero scope.
 - [`code0-usage-reflection-template.md`](./code0-usage-reflection-template.md) — record actual Code0 use only.
 
-**Scope and integrity note:** The Software Testing assessment is CodeZero itself; the CampusTask suite is separate developer verification and is not substituted for CodeZero testing. The authentic `frigga.code0` CodeZero extension v2.3.2 is installed, but interactive activation, Frigga sign-in, provider setup, and assistant behavior have not been verified. All 30 CodeZero test cases remain Blocked pending interactive access/authorization; no assistant response or CodeZero activity is claimed.
+**Scope and integrity note:** The Software Testing assessment is CodeZero itself; the CampusTask suite is separate developer verification and is not substituted for CodeZero testing. Four genuine CodeZero interactions were recorded. TC-006, TC-010, TC-012, and TC-014 are Pass; TC-017 is Fail due to reproducibly infeasible UI test guidance (report CODEZERO-001); the remaining 25 cases are Not Run.
 
 Official extension: [CodeZero on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=frigga.code0).
 
@@ -25,7 +26,8 @@ Official extension: [CodeZero on the VS Code Marketplace](https://marketplace.vi
 - Browser checks covered empty state, task creation/edit/status/filter/delete, responsive layout, modal keyboard use, and API error/retry recovery.
 - Genuine **application-only** screenshots: [`TC-APP-17-task-board-empty.png`](./evidence/TC-APP-17-task-board-empty.png) and [`TC-APP-18-task-created.png`](./evidence/TC-APP-18-task-created.png). These are not CodeZero evidence.
 - Confirmed fixed defects and observed retests are documented in [`confirmed-bugs.md`](./confirmed-bugs.md). No open application defect was reproduced in these checks.
-- CodeZero: 30/30 cases remain Blocked. The `frigga.code0` v2.3.2 extension is installed and its manifest declares chat and repository tooling, but the VS Code UI has not been opened and no Frigga sign-in, organization connection, or provider setup has been observed. No CodeZero behavior or activity is claimed. The previously inspected `Code0.code0-custom` theme is a separate, unrelated Marketplace item and is not used.
+- CodeZero cases: TC-006, TC-010, TC-012 and TC-014 Pass; TC-017 Fail (CODEZERO-001); 25 Not Run. Four genuine prompts/responses and checks are documented in [`code0-usage-reflection-template.md`](./code0-usage-reflection-template.md). The three CodeZero screenshots are distinct from the two application-only images. The Files view showed no repositories connected to the team graph; responses used the local workspace.
+- Additional CodeZero results: TC-006 verified local-workspace fallback; TC-010 verified a function trace; TC-014 repeated the same prompt and found core facts stable; TC-017 failed after source review identified invalid UI steps in two answers. See [`CODEZERO-001-invalid-ui-test-guidance.md`](./CODEZERO-001-invalid-ui-test-guidance.md), the reflection, and additional evidence images. TC-017 is a CodeZero answer-quality issue, not a CampusTask defect.
 - Execution timestamps were not captured for each individual operation; the CSV records the verified local session date and timezone (IST), not fabricated per-case times.
 - The source and evidence were pushed to the public [Frigga-Cloud-Project repository](https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project).
 

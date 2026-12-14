@@ -11,4 +11,4 @@
 | Reliability & recovery | TC-022–023, TC-025, TC-028–029 | Network, workspace switching and lifecycle |
 | Permissions & evidence | TC-026–027, TC-030 | Unsaved state, access boundaries and independent verification |
 
-All 33 CampusTask cases in `application-test-cases.csv` passed during local API/browser execution on 2026-12-14 (IST); see `execution-log.csv` for observed results. All 30 CodeZero cases remain Blocked. Authentic `frigga.code0` v2.3.2 is installed, but interactive activation, Frigga authentication, and assistant behavior have not been verified. No CodeZero functionality is claimed as exercised.
+All 33 CampusTask cases in `application-test-cases.csv` passed during local API/browser execution on 2026-12-14 (IST); see `execution-log.csv` for observed results. CodeZero cases: TC-006, TC-010, TC-012 and TC-014 Pass; TC-017 Fail; 25 Not Run. The authentic CodeZero responses used the local workspace; team-graph indexing and the remaining scenarios are unverified.

@@ -7,7 +7,7 @@ This pack covers two separate targets:
 - CodeZero extension exploration in `test-cases.csv`.
 - CampusTask application verification in `application-test-cases.csv`.
 
-The cases began as test designs; current outcomes are recorded in the CSVs. The CampusTask cases have been executed and are marked Pass. The authentic `frigga.code0` CodeZero extension v2.3.2 is installed, but interactive activation, account/organization sign-in, and provider access have not been verified; its 30 cases remain Blocked. After the user completes the required VS Code sign-in/provider steps, append an attempt to `execution-log.csv` rather than overwriting prior records. Do not change a status, record an actual result, or attach evidence without execution.
+The cases began as test designs; current outcomes are recorded in the CSVs. The CampusTask cases have been executed and are marked Pass. Current CodeZero results: TC-006, TC-010, TC-012 and TC-014 Pass; TC-017 Fail (CODEZERO-001); 25 Not Run. Append each later attempt to `execution-log.csv` rather than overwriting prior records. Do not change a status, record an actual result, or attach evidence without execution.
 
 ## 1. Record the environment
 
@@ -38,7 +38,7 @@ For manual browser/API cases:
 
 ## 3. Execute CodeZero cases
 
-Use the installed `frigga.code0` CodeZero extension in the real VS Code window and the same repository revision for comparable runs. Open the CodeZero Activity Bar view. If needed, run **CodeZero: Sign In**, authenticate with the Frigga account, verify the email one-time code in the browser, and select the correct organization. In CodeZero Settings, configure a chat provider: sign in to OpenRouter or enter a key using the extension's secure UI (never paste keys into this log/chat), or use a supported agent CLI already installed and authenticated locally. Capture VS Code/extension versions, non-sensitive setup state, prompt, response summary, evidence, and limitations. Do not infer product behavior from package metadata. Keep tests Blocked until actual interactive access and required authorization are available.
+Use the installed `frigga.code0` CodeZero extension in the real VS Code window and the same repository revision for comparable runs. A real prompt has already returned a response in CodeZero Chat; the interface showed `OpenRouter · free`. Re-authenticate only if the session requires it; never enter credentials, one-time codes, or keys into this log/chat. Capture non-sensitive setup state, prompt, response summary, evidence, and limitations. Do not infer product behavior from package metadata. Mark an individual case Pass, Fail, Blocked, or Not Run according to what actually occurred.
 
 ## 4. Record results
 

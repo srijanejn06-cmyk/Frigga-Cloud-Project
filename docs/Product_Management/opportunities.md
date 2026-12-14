@@ -18,7 +18,7 @@ This is a hypothesis-led assessment, not completed user research. The opportunit
 | PO-08 | Repository-aware glossary | Feature request | Domain terms and abbreviations are difficult to learn in large codebases. | Medium | Low | P2 |
 | PO-09 | Team-shared codebase Q&A | Feature request | Teams repeat discoveries and lose context between contributors. | Medium | High | P2 |
 | PO-10 | Onboarding progress checklist | Usability improvement | New developers need a structured path from repository setup to first contribution. | Medium | Medium | P2 |
-| PO-11 | Indexing status and controls | Usability improvement | Users need visibility into what is indexed, stale or excluded. | High | Medium | P1 |
+| PO-11 | Local vs. indexed workspace scope and status | Usability improvement | A user needs a clear, persistent indication of whether chat is using an indexed team repository or falling back to the open local workspace. | High | Medium | P1 |
 | PO-12 | Privacy and exclusion controls | Usability improvement | Teams need clear control over files and secrets excluded from AI context. | High | Medium | P1 |
 
 ## Assessment synthesis
@@ -31,7 +31,7 @@ The three feature proposals develop the highest-value themes into testable conce
 
 Privacy/exclusion controls (PO-12) and index freshness/visibility (PO-11) are cross-cutting requirements, not optional polish. They should be included in discovery and technical design for any feature using indexed source.
 
-The type, impact, feasibility, and priority labels are hypotheses, not findings from CodeZero sessions or user research. The current assessment identifies 12 opportunities on paper; the requirement for 10 **genuine, product-validated** opportunities remains blocked pending interactive exploration and user evidence.
+The type, impact, feasibility, and priority labels are hypotheses, not findings from user research. In one observed session, CodeZero's Files view showed no team-graph repositories and chat explicitly fell back to the local workspace; this supports PO-11 as an observed opportunity to validate, not proof of frequency or impact. Other candidates remain hypotheses. The requirement for 10 **genuine, product-validated** opportunities remains incomplete pending broader product exploration and user evidence.
 
 ## Validation plan
 

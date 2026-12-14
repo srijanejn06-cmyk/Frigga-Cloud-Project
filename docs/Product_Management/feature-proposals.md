@@ -2,7 +2,7 @@
 
 ## Evidence status
 
-These are complete proposal drafts, not validated product findings. The authentic CodeZero UI and user workflows have not been explored in this session. In particular, installed package metadata already declares Graph and Functions features; proposals 2 and 3 must be checked for duplication and reframed as improvements/extensions if those existing workflows already solve the stated need.
+These are complete proposal drafts, not validated product findings. One read-only CodeZero workflow was explored, but it does not validate these proposals. In particular, installed package metadata already declares Graph and Functions features; proposals 2 and 3 must be checked for duplication and reframed as improvements/extensions if those existing workflows already solve the stated need.
 
 ## Proposal 1 — Evidence-Linked Answers
 

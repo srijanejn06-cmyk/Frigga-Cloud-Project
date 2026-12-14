@@ -135,6 +135,10 @@ Repository indexing, language parsers, VS Code navigation APIs, file revision tr
 - Users prefer a small number of claim-relevant citations over citations on every sentence.
 - Existing workspace exclusion and permission controls can be reused without weakening them.
 
+## Assessment evidence and validation boundary
+
+One CodeZero session in VS Code produced a source-cited cross-file answer while its Files view showed no repositories connected to the team graph; chat reported using the open local workspace. This is a single observed interaction, not proof of common user pain, a measured verification-time problem, or a gap in existing repository-indexing features. A separate QA-discovery prompt also produced UI test steps inconsistent with the source form constraints, recorded as CODEZERO-001. These observations motivate validation of citation traceability, workspace-scope clarity, and evidence-aware responses, but do not validate this PRD's target users or proposed solution. Validate existing capabilities and user need before roadmap commitment.
+
 ## 15. Measurement plan
 
 Establish a baseline during discovery before setting numeric launch targets. The following are proposed metric definitions, not measured results:
