@@ -63,7 +63,7 @@ This checklist maps the three internship requirement briefs supplied in the conv
 | Ensure no credentials/secrets are committed | COMPLETE | No real `.env` is tracked; local `server/.env` is ignored. Example environment files contain placeholders. |
 | Run application and available tests | COMPLETE | Current MongoDB service, API, and client responded; database list was empty after cleanup. Automated tests, build, and dependency audits passed. |
 | Preserve existing application screenshots and label their scope | COMPLETE | `TC-APP-17-task-board-empty.png` and `TC-APP-18-task-created.png` remain in the QA evidence folder and are labelled application-only throughout the docs. |
-| Latest CodeZero activity updates included in public repository | INCOMPLETE | Local documents/evidence are prepared. Commit and push them, then verify the remote file list/ref before marking complete. |
+| Latest CodeZero activity updates included in public repository | COMPLETE | Commit `9884351` is pushed to public `main`; GitHub confirms the defect report and all three CodeZero screenshots, alongside both original application screenshots. |
 
 ## Final status and remaining student actions
 
