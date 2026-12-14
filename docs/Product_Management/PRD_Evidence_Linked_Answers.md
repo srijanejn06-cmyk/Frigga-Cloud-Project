@@ -58,6 +58,8 @@ Developers using AI to understand unfamiliar code need to verify explanations qu
 5. Developer clicks a citation and inspects the source.
 6. If the file changed, Code0 warns and offers to refresh the evidence.
 
+The corresponding proposed flow is also available as a Mermaid diagram in [`user-flow.mmd`](./user-flow.mmd).
+
 ## 8. Text wireframe
 ```text
 ┌─────────────────────────────────────────────────────────────┐

@@ -4,7 +4,7 @@
 |---|---|
 | Operating system and version | Microsoft Windows 11 Home Single Language, build 26300 |
 | VS Code version | 1.141.0 |
-| Authentic CodeZero extension version | `frigga.code0` / CodeZero AI IDE 2.3.2 is installed; VS Code CLI inventory and the installed extension manifest were inspected on 2026-12-14. The extension UI has not yet been opened in this session. |
+| Authentic CodeZero extension version | [`frigga.code0` / CodeZero AI IDE 2.3.2](https://marketplace.visualstudio.com/items?itemName=frigga.code0) is installed; VS Code CLI inventory and the installed extension manifest were inspected on 2026-12-14. The extension UI has not yet been opened in this session. |
 | Node.js / npm versions | Node.js v24.11.0 / npm 11.6.1 (server requires Node.js 20.19+) |
 | Browser and version | Microsoft Edge 159.0.4402.55; integrated browser used for app workflows |
 | Repository name and URL | CampusTask Frigga Assessment; subsequently published to https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project |

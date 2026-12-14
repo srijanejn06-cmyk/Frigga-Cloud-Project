@@ -10,9 +10,12 @@ This folder contains a test plan for the CodeZero VS Code extension and the Camp
 - [`execution-log.csv`](./execution-log.csv) — append one row for each actual attempt.
 - [`environment-report-template.md`](./environment-report-template.md) — environment capture.
 - [`bug-report-template.md`](./bug-report-template.md) — reproducible issue reporting.
+- [`codezero-findings-triage.md`](./codezero-findings-triage.md) — separates CodeZero defects, usability improvements, and feature requests; application defects are explicitly out of CodeZero scope.
 - [`code0-usage-reflection-template.md`](./code0-usage-reflection-template.md) — record actual Code0 use only.
 
-**Integrity note:** The authentic `frigga.code0` CodeZero extension v2.3.2 is installed, but interactive activation, Frigga sign-in, provider setup, and assistant behavior have not been verified. All 30 CodeZero test cases remain Blocked pending interactive access/authorization; no assistant response or CodeZero activity is claimed. CampusTask results below were observed and recorded separately.
+**Scope and integrity note:** The Software Testing assessment is CodeZero itself; the CampusTask suite is separate developer verification and is not substituted for CodeZero testing. The authentic `frigga.code0` CodeZero extension v2.3.2 is installed, but interactive activation, Frigga sign-in, provider setup, and assistant behavior have not been verified. All 30 CodeZero test cases remain Blocked pending interactive access/authorization; no assistant response or CodeZero activity is claimed.
+
+Official extension: [CodeZero on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=frigga.code0).
 
 ## Execution record — 2026-12-14 (IST)
 

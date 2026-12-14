@@ -1,5 +1,9 @@
 # Three Feature Proposals
 
+## Evidence status
+
+These are complete proposal drafts, not validated product findings. The authentic CodeZero UI and user workflows have not been explored in this session. In particular, installed package metadata already declares Graph and Functions features; proposals 2 and 3 must be checked for duplication and reframed as improvements/extensions if those existing workflows already solve the stated need.
+
 ## Proposal 1 — Evidence-Linked Answers
 
 ### Problem statement
@@ -26,6 +30,13 @@ For repository-grounded answers, show clickable file references and line ranges 
 ### Technical considerations and dependencies
 Requires symbol-aware indexing, stable file/line mapping, handling of unsaved changes, repository revision awareness, and privacy-safe telemetry. Line references must be refreshed when files change.
 
+### MVP, success measures, and risks
+
+- **MVP:** Claim-relevant clickable file/line citations, explicit evidence versus inference labels, and clear missing/stale-source handling for supported languages.
+- **Proposed success measures:** Citation relevance, citation navigation success, independent verification time, stale/broken citation rate, and confidence calibration. Establish baselines before setting numeric targets.
+- **Key risks:** Misleading citations can create false confidence; source excerpts and telemetry must respect workspace privacy and exclusions.
+- **Validation gate:** Confirm CodeZero does not already provide equivalent citations; test with repository questions and independent source review.
+
 ## Proposal 2 — Interactive Architecture & Dependency Map
 
 ### Problem statement
@@ -51,6 +62,13 @@ Generate a navigable graph of folders, modules, imports, API routes and key symb
 ### Technical considerations and dependencies
 Requires language-aware parsing, graph storage, incremental updates, cycle handling and graceful fallback for dynamic imports or unsupported languages. Avoid presenting inferred edges as certain.
 
+### MVP, success measures, and risks
+
+- **MVP:** Improve filtering, entry-point navigation, and evidence labels in the existing CodeZero Graph if hands-on testing shows those gaps; do not duplicate current Graph functionality.
+- **Proposed success measures:** Time to answer a defined architecture-navigation task, correct relationship identification, and user-rated usefulness of graph paths.
+- **Key risks:** Incomplete static analysis can imply false relationships; large graphs can overwhelm users and degrade performance.
+- **Validation gate:** Inspect existing Graph behavior first, then test a representative repository with known imports and dynamic edges.
+
 ## Proposal 3 — Change Impact & Test Discovery
 
 ### Problem statement
@@ -75,3 +93,10 @@ Given a selected file, function or proposed diff, identify likely callers, depen
 
 ### Technical considerations and dependencies
 Needs reliable reference indexing, test-framework detection, diff parsing and language support. Recommendations must not imply that every listed test is exhaustive.
+
+### MVP, success measures, and risks
+
+- **MVP:** For a selected symbol or diff, show evidence-backed callers and likely related tests with confidence labels; retain the developer's choice about what to run.
+- **Proposed success measures:** Relevant tests surfaced, missed regression paths found during review, false-positive recommendation rate, and time to assemble a regression set.
+- **Key risks:** Incomplete reference indexes can omit callers or tests; overconfident recommendations may create a false sense of coverage.
+- **Validation gate:** Compare suggestions with manually verified call graphs and test mappings, and first establish whether the current Functions/Tasks tools already support this workflow.
