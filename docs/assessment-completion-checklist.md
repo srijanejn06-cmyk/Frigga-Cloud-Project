@@ -34,7 +34,7 @@ This checklist maps every requirement stated in the user's consolidated instruct
 
 | Requirement | Status | Evidence / remaining work |
 |---|---|---|
-| At least 10 product improvement opportunities | COMPLETE | 12 hypothesis-labelled opportunities and validation needs in [`opportunities.md`](./Product_Management/opportunities.md). |
+| At least 10 genuine product improvement opportunities | BLOCKED | 12 clearly labelled hypotheses are documented in [`opportunities.md`](./Product_Management/opportunities.md), but they could not be validated as genuine Code0 product problems without access to the actual product and target users. |
 | Three detailed feature proposals | COMPLETE | Three proposals, workflows, users, value and technical considerations in [`feature-proposals.md`](./Product_Management/feature-proposals.md). |
 | Detailed PRD for strongest feature | COMPLETE | Evidence-Linked Answers PRD includes problem, objectives/non-goals, personas, stories, functional/non-functional requirements, journey, wireframe, milestones, metrics and acceptance criteria. |
 | Validate product hypotheses with Code0 users | BLOCKED | The opportunities are explicitly labelled hypotheses, not user research. Genuine discovery requires access to Code0 and target users; do not represent the proposed validation plan as completed research. |
