@@ -4,10 +4,10 @@
 
 This pack covers two separate targets:
 
-- Code0 extension exploration in `test-cases.csv`.
+- CodeZero extension exploration in `test-cases.csv`.
 - CampusTask application verification in `application-test-cases.csv`.
 
-The cases began as test designs; current outcomes are recorded in the CSVs. The CampusTask cases have been executed and are marked Pass. Code0 cases are Blocked because the actual assistant extension was not available. For future runs, append a new attempt to `execution-log.csv` rather than overwriting the existing record. Do not change a status, record an actual result, or attach evidence without execution. A test that cannot be attempted is Blocked with the missing prerequisite recorded; it is not a Pass or Fail.
+The cases began as test designs; current outcomes are recorded in the CSVs. The CampusTask cases have been executed and are marked Pass. The authentic `frigga.code0` CodeZero extension v2.3.2 is installed, but interactive activation, account/organization sign-in, and provider access have not been verified; its 30 cases remain Blocked. After the user completes the required VS Code sign-in/provider steps, append an attempt to `execution-log.csv` rather than overwriting prior records. Do not change a status, record an actual result, or attach evidence without execution.
 
 ## 1. Record the environment
 
@@ -36,9 +36,9 @@ For manual browser/API cases:
 4. Open the Vite URL and execute the app cases using disposable test tasks.
 5. Verify create/read/update/delete persistence and API behavior; remove test data afterward.
 
-## 3. Execute Code0 cases
+## 3. Execute CodeZero cases
 
-Use the real Code0-enabled VS Code environment and the same repository revision for comparable runs. Capture the VS Code and extension versions, account/setup state, prompt, response summary, evidence, and any relevant limitations. Do not paste credentials or confidential repository content into the log. If Code0 is unavailable, record the affected case as Blocked and why; do not infer product behavior from source code in this repository.
+Use the installed `frigga.code0` CodeZero extension in the real VS Code window and the same repository revision for comparable runs. Open the CodeZero Activity Bar view. If needed, run **CodeZero: Sign In**, authenticate with the Frigga account, verify the email one-time code in the browser, and select the correct organization. In CodeZero Settings, configure a chat provider: sign in to OpenRouter or enter a key using the extension's secure UI (never paste keys into this log/chat), or use a supported agent CLI already installed and authenticated locally. Capture VS Code/extension versions, non-sensitive setup state, prompt, response summary, evidence, and limitations. Do not infer product behavior from package metadata. Keep tests Blocked until actual interactive access and required authorization are available.
 
 ## 4. Record results
 

@@ -38,4 +38,4 @@ These are real defects observed during the 2026-12-14 application session. Both 
 
 ## Defect disposition
 
-No unresolved CampusTask defect was reproduced in the recorded checks. A separate duplicate API start was rejected by the OS with `EADDRINUSE`; this was a test-process collision, not recorded as an application defect. The Code0 assistant was unavailable, so no Code0 behavior or defect was tested.
+No unresolved CampusTask defect was reproduced in the recorded checks. A separate duplicate API start was rejected by the OS with `EADDRINUSE`; this was a test-process collision, not recorded as an application defect. The authentic CodeZero extension is installed, but the UI and assistant have not been opened or tested, so no CodeZero behavior or defect is claimed.

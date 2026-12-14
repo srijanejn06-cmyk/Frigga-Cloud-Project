@@ -96,7 +96,7 @@ The Node test suite exercises the same task validator used by the API and starts
 - Backend and frontend dependency audits: 0 vulnerabilities each.
 - Local MongoDB-backed API CRUD, validation, search/filter, and error cases passed.
 - Browser create/edit/status/search/filter/delete, responsive layout, modal keyboard use, and API error/retry checks passed.
-- All 33 CampusTask QA cases passed; 30 Code0 assessment cases remain blocked because the authentic assistant was unavailable. The test cases and captured outcomes are in `docs/QA_Assessment/`; genuine UI captures are in `docs/QA_Assessment/evidence/`.
+- All 33 CampusTask QA cases passed. The authentic `frigga.code0` CodeZero extension v2.3.2 is installed, but account authorization and interactive assistant access have not been verified; all 30 CodeZero cases remain Blocked. The test cases and captured outcomes are in `docs/QA_Assessment/`; the two existing genuine UI captures are application evidence only, not CodeZero evidence.
 
 ## Assessment deliverables
 - QA execution instructions, Code0 cases, CampusTask cases, and templates: `docs/QA_Assessment/`
@@ -105,10 +105,10 @@ The Node test suite exercises the same task validator used by the API and starts
 - Requirement-by-requirement status and remaining blockers: [`docs/assessment-completion-checklist.md`](./docs/assessment-completion-checklist.md)
 - Confirmed fixed defect reports: [`docs/QA_Assessment/confirmed-bugs.md`](./docs/QA_Assessment/confirmed-bugs.md)
 
-CampusTask execution results are recorded in the QA CSVs. Code0 cases remain blocked because the only matching Marketplace item was a custom theme rather than the Code0 assistant; no Code0 behavior or login is claimed. Do not record unobserved outcomes as Pass/Fail.
+CampusTask execution results are recorded in the QA CSVs. CodeZero cases remain Blocked pending interactive VS Code access and Frigga account/provider authorization; package metadata inspection is not assistant use. Do not record unobserved outcomes as Pass/Fail.
 
 ## Code0 development-tool reflection
-Complete the activity log in `docs/code0-development-log.md` only after performing the corresponding actions in Code0. Record the prompt, output summary and independent verification. Do not claim an activity that was not performed.
+Complete the activity log in `docs/code0-development-log.md` only after performing the corresponding actions in CodeZero. Record the prompt, output summary and independent verification. Do not claim an activity that was not performed.
 
 ## Assessment notes
-This project folder has a credential-free local MongoDB configuration in ignored `server/.env`; it is not part of the submission. The assessment was committed and pushed to the public repository [srijanejn06-cmyk/Frigga-Cloud-Project](https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project). Code0 assistant testing remains blocked: the only matching Marketplace item was an unrelated custom theme, so no Code0 behavior or login is claimed.
+This project folder has a credential-free local MongoDB configuration in ignored `server/.env`; it is not part of the submission. The assessment is committed and pushed to the public repository [srijanejn06-cmyk/Frigga-Cloud-Project](https://github.com/srijanejn06-cmyk/Frigga-Cloud-Project). The authentic CodeZero extension is installed, but its account connection and runtime behavior are not yet verified.

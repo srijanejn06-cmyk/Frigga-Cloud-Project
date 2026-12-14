@@ -4,12 +4,12 @@
 Code0 is presented in the assessment brief as an AI-native engineering workspace intended to help developers and AI coding agents understand software projects and codebases.
 
 ## Execution status
-Hands-on Code0 exploration was not possible on 2026-12-14: the only Marketplace result inspected (`Code0.code0-custom` 0.1.0) identifies itself as a custom theme and exposes no assistant commands. It was uninstalled. The observations below remain explicitly pending; this report does not claim Code0 product behavior or user research.
+The authentic `frigga.code0` CodeZero AI IDE extension v2.3.2 is installed. Its local manifest and bundled README declare repository chat, Files, Graph, Functions, Tasks, Git Tree, indexing/sharing, and provider integrations. The extension UI has not been opened in this session; Frigga account connection, organization selection, provider setup, and runtime features remain unverified. Accordingly, the observations below remain pending and this report does not claim hands-on CodeZero behavior or user research.
 
 ## Exploration protocol
-1. Install the Code0 VS Code extension.
+1. Open and activate the installed CodeZero VS Code extension.
 2. Open a public repository with multiple modules and a clear README.
-3. Ask Code0 for an architecture overview.
+3. Ask CodeZero for an architecture overview.
 4. Trace one user workflow across at least two modules.
 5. Investigate a function, dependency and missing-file query.
 6. Repeat selected prompts and compare claims against source.

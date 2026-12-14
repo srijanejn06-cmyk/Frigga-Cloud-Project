@@ -27,14 +27,14 @@ This checklist maps every requirement stated in the user's consolidated instruct
 | Functional, negative, validation and regression coverage | COMPLETE | Case suite includes CRUD, filtering, validation boundaries, malformed input, API recovery, persistence, keyboard and CORS checks. |
 | Genuine bug reports with reproduction, severity, impact, fix and evidence | COMPLETE | Two observed and fixed defects are detailed in [`confirmed-bugs.md`](./QA_Assessment/confirmed-bugs.md). Failure screenshots were not captured; reports state this and cite actual observations and retests. No unresolved defect is fabricated. |
 | Environment, execution, evidence and retesting records | COMPLETE | QA environment report, execution guide, execution log and evidence folder are included. |
-| 3–5 examples of actual Code0 use/reflection | BLOCKED | No actual Code0 assistant was available, so examples cannot be genuine. The reflection template is provided; complete it only after using the target assistant. |
-| Code0 test execution | BLOCKED | 30 Code0 test designs are recorded as Blocked. Requires the actual Code0 extension/product and any required authorized account/workspace access. |
+| 3–5 examples of actual CodeZero use/reflection | BLOCKED | Authentic `frigga.code0` CodeZero AI IDE v2.3.2 is installed, but it has not been opened or used in the interactive VS Code UI. The reflection template is ready; genuine activities require Frigga sign-in and working assistant/provider access. |
+| CodeZero test execution | BLOCKED | All 30 CodeZero cases remain Blocked. The extension is installed, but account/organization access, provider configuration, and interactive assistant behavior are not yet verified. |
 
 ## 3. Product Management Assessment
 
 | Requirement | Status | Evidence / remaining work |
 |---|---|---|
-| At least 10 genuine product improvement opportunities | BLOCKED | 12 clearly labelled hypotheses are documented in [`opportunities.md`](./Product_Management/opportunities.md), but they could not be validated as genuine Code0 product problems without access to the actual product and target users. |
+| At least 10 genuine product improvement opportunities | BLOCKED | 12 clearly labelled hypotheses are documented in [`opportunities.md`](./Product_Management/opportunities.md), but they could not be validated as genuine CodeZero product problems without interactive product access and target-user evidence. |
 | Three detailed feature proposals | COMPLETE | Three proposals, workflows, users, value and technical considerations in [`feature-proposals.md`](./Product_Management/feature-proposals.md). |
 | Detailed PRD for strongest feature | COMPLETE | Evidence-Linked Answers PRD includes problem, objectives/non-goals, personas, stories, functional/non-functional requirements, journey, wireframe, milestones, metrics and acceptance criteria. |
 | Validate product hypotheses with Code0 users | BLOCKED | The opportunities are explicitly labelled hypotheses, not user research. Genuine discovery requires access to Code0 and target users; do not represent the proposed validation plan as completed research. |
@@ -46,15 +46,15 @@ This checklist maps every requirement stated in the user's consolidated instruct
 | Secret exclusion and repository readiness | COMPLETE | Local `server/.env` is ignored; the committed project uses placeholders in example files. Verify current Git state before any final push. |
 | GitHub submission | COMPLETE | The current updates are committed and pushed to `srijanejn06-cmyk/Frigga-Cloud-Project` on `main`. |
 | Exact original-email requirement audit | BLOCKED | Provide the three original emails (or complete text) to reconcile any requirements not included in the consolidated request. |
-| Code0-only assessment evidence | BLOCKED | Install/access the authentic Code0 assistant, authorize it if necessary, perform 3–5 real activities, and add genuine reflection/evidence. Do not substitute a similarly named theme or extension. |
+| CodeZero-only assessment evidence | BLOCKED | The authentic extension is installed, but it must be opened and authorized, then used for 3–5 real activities with genuine reflection/evidence. Do not substitute a similarly named theme or extension. |
 
 ## Final status
 
-The MERN, QA, and product-document deliverables in the supplied consolidated scope are prepared, and local checks are recorded. **The complete assessment is not declared complete:** the Code0-specific work and exact reconciliation against the unavailable original emails remain blocked.
+The MERN, QA, and product-document deliverables in the supplied consolidated scope are prepared, and local checks are recorded. **The complete assessment is not declared complete:** CodeZero interaction/authorization, validation of product opportunities with evidence, and exact reconciliation against the unavailable original emails remain blocked.
 
 ### Final submission actions
 
 1. Review the GitHub project and submit its repository URL through the assessment portal.
 2. Provide the original three assessment emails if an exact requirement audit is required.
-3. Obtain access to the actual Code0 assistant and complete the blocked Code0 activities; then update the QA log and reflection using only observed results.
+3. Open CodeZero in VS Code. If prompted, sign in with the Frigga account, verify the email one-time code in the browser, choose the correct organization, and configure an assistant provider in Settings (OpenRouter sign-in/key or a supported locally authenticated agent CLI). Do not share credentials, OTPs, or API keys in chat. Then complete the blocked CodeZero tests and reflection using only observed results.
 4. If the assessment portal requires screenshots, submit the two genuine app screenshots already in `docs/QA_Assessment/evidence/`; do not present them as Code0 evidence.
